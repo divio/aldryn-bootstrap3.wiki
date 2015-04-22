@@ -3,7 +3,7 @@
 > A slideshow component for cycling through elements, like a carousel. Nested carousels are not supported.
 
 
-###introduction
+### Introduction
 
 The basic dom structure of the bootstrap carousel is this:
 
@@ -20,7 +20,7 @@ so the equivalent structure in "structure mode" is:
 In order to achieve this you will need the aldryn bootstrap3 plugin
 
 
-###usage
+### Usage
 
 1. In your project switch to structure mode and add the boostrap3 plugin "carousel"
 
@@ -33,7 +33,7 @@ In order to achieve this you will need the aldryn bootstrap3 plugin
 ***
 
 
-### add a custom style
+### Add a custom style
 
 You can also add a custom style to yoiur carousel to your set. In order to do so, go to the control panel > manage addons > aldryn bootstrap3 addon > add a style name to the style field
 
@@ -50,7 +50,7 @@ templates > aldryn_bootstrap3 > plugins > carousel > "text-carousel"
 
 [example](https://www.dropbox.com/s/qgyd8eg8r33k4qy/carousel-add-style.png?dl=0)
 
-### style your carousel
+### Style your carousel
 
 you can style your new style carousel by addig the class 
 .carousel-style-"your-style-carousel"
