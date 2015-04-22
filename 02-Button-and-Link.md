@@ -1,8 +1,8 @@
 ## Button and Link
 
->Bootstrap includes the button classes on an <a>, <button>, or <input> element..
+Bootstrap includes the button classes on an <a>, <button>, or <input> element..
 
-###introduction
+### Introduction
 
 The basic dom structure of the bootstrap button/link is this:
 
