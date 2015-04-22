@@ -48,7 +48,7 @@ To be able to use your own style carousel you need to copy the templates from th
 E.g. if the new style we added is "text-carousel" just create a folder in with the same name in 
 templates > aldryn_bootstrap3 > plugins > carousel > "text-carousel"
 
-[example](https://www.dropbox.com/s/qgyd8eg8r33k4qy/carousel-add-style.png?dl=0)
+>[example](https://www.dropbox.com/s/qgyd8eg8r33k4qy/carousel-add-style.png?dl=0)
 
 ### Style your carousel
 
@@ -56,8 +56,8 @@ you can style your new style carousel by addig the class
 
 `.carousel-style-"your-style-carousel"`
 
-E.g. if the own style carousel has the name "text-carousel"
+>E.g. if the own style carousel has the name "text-carousel"
 
-the class will be:
+>the class will be:
 
-`.carousel-style-text-carousel`
+>`.carousel-style-text-carousel`
