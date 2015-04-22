@@ -1,10 +1,8 @@
 ## Grid
 
+Bootstrap includes a responsive, mobile-first fluid grid system that appropriately scales up to 24 columns as the device or viewport size increases. It includes predefined classes for easy layout options, as well as powerful mixins for generating more semantic layouts.
 
-
->Bootstrap includes a responsive, mobile-first fluid grid system that appropriately scales up to 24 columns as the device or viewport size increases. It includes predefined classes for easy layout options, as well as powerful mixins for generating more semantic layouts.
-
-###introduction
+### Introduction
 
 The basic dom structure of the bootstrap grid is this:
 
