@@ -4,7 +4,7 @@
 
 ###introduction
 
-The basic dom structure of the bootstrap grid is this:
+The basic dom structure of the bootstrap blockquote is this:
 
 `<blockquote>
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
