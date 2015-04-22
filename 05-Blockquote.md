@@ -1,8 +1,8 @@
 ## Blockquote
 
-> For quoting blocks of content from another source within your document.
+For quoting blocks of content from another source within your document.
 
-###introduction
+### Introduction
 
 The basic dom structure of the bootstrap blockquote is this:
 
