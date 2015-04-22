@@ -52,8 +52,9 @@ templates > aldryn_bootstrap3 > plugins > carousel > "text-carousel"
 
 ### Style your carousel
 
-you can style your new style carousel by addig the class 
-.carousel-style-"your-style-carousel"
+you can style your new style carousel by addig the class
+
+`.carousel-style-"your-style-carousel"`
 
 E.g. if the own style carousel has the name "text-carousel"
 
