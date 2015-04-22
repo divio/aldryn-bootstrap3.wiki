@@ -21,8 +21,6 @@ In order to achieve this you will need the aldryn bootstrap3 plugin
 
 1. In your project switch to structure mode and add the boostrap3 plugin "image"
 
-2. You also can add it to the CKEditor
-
 >it should look like this [example](https://www.dropbox.com/s/crts01c9hntlto9/link%3Abutton.png?dl=0) 
 
 ***
