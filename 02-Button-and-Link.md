@@ -17,7 +17,7 @@ so the equivalent structure in "structure mode" is:
 In order to achieve this you will need the aldryn bootstrap3 plugin
 
 
-###usage
+### Usage
 
 1. In your project switch to structure mode and add the boostrap3 plugin "link/button"
 
@@ -30,7 +30,7 @@ In order to achieve this you will need the aldryn bootstrap3 plugin
 ***
 
 
-###Custom Class link/button
+### Custom Class link/button
 
 You can also add a custom class to you link/button. In order to do so select custom in context field.
 
