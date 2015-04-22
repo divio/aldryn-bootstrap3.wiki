@@ -14,15 +14,17 @@ The basic dom structure of the bootstrap grid is this:
 
      <div class="row">
 
-          <div class="col-md-24">`
+          <div class="col-md-24">
 
-so the equivalent structure in structure mode is:
+
+so the equivalent structure in "structure mode" is:
 
 `style plugin "container"`
 
      boostrap plugin "row"
 
-          boostrap plugin "column"`
+          boostrap plugin "column"
+
 
 In order to achieve this we will need the [style plugin](https://github.com/aldryn/aldryn-style)
 and aldryn bootstrap3 plugin
@@ -38,3 +40,22 @@ so please check on manage addons [if the style plugin has the class "container"]
 3. Add the column plugin
 
 >it should look like this [example](https://www.dropbox.com/s/rkp6yza7ros4zdd/grid.png?dl=0) 
+
+***
+
+
+##Row
+
+The row holds the columns together
+
+When you create a row, you can automatically create the columns inside this row for faster development.
+
+[example](https://www.dropbox.com/s/wqsnhsjugf4hfia/row.png?dl=0)
+
+##Column
+
+In the **advanced section** you can add classes to this column
+
+[example](https://www.dropbox.com/s/eh7xc1yiayzzzus/column.png?dl=0)
+
+you also can change the tag.
