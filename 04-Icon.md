@@ -8,7 +8,7 @@ you can choose from:
 
 > Fontawesome with a library containing around 519 icons.
 
-###introduction
+### Introduction
 
 The basic dom structure of the bootstrap grid is this:
 
@@ -27,7 +27,7 @@ so the equivalent structure in "structure mode" is:
 In order to achieve this you will need the aldryn bootstrap3 plugin
 
 
-###usage
+### Usage
 
 1. In your project switch to structure mode and add the boostrap3 plugin "icon"
 
