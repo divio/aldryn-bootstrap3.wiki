@@ -2,7 +2,7 @@
 
 > Use the well as a simple effect on an element to give it an inset effect.
 
-###introduction
+### Introduction
 
 The basic dom structure of the bootstrap grid is this:
 
@@ -19,7 +19,7 @@ so the equivalent structure in "structure mode" is:
 In order to achieve this you will need the aldryn bootstrap3 plugin and the text plugin
 
 
-###usage
+### Usage
 
 1. In your project switch to structure mode and add the boostrap3 plugin "well"
 
@@ -28,7 +28,4 @@ In order to achieve this you will need the aldryn bootstrap3 plugin and the text
 2. add a text
 
 >it should look like this [example](https://www.dropbox.com/s/1qrplps8a81x4tx/well.png?dl=0) 
-
-***
-
 
