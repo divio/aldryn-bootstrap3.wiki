@@ -2,9 +2,9 @@
 
 > Provide contextual feedback messages for typical user actions with the handful of available and flexible alert messages.
 
-###introduction
+### Introduction
 
-The basic dom structure of the bootstrap grid is this:
+The basic dom structure of the bootstrap alert is this:
 
 `<div class="alert alert-success" role="alert">some message</div>`
 
@@ -19,7 +19,7 @@ so the equivalent structure in "structure mode" is:
 In order to achieve this you will need the aldryn bootstrap3 plugin and the text plugin
 
 
-###usage
+### Usage
 
 1. In your project switch to structure mode and add the boostrap3 plugin "alert"
 
@@ -32,10 +32,9 @@ In order to achieve this you will need the aldryn bootstrap3 plugin and the text
 ***
 
 
-### add icon
+### Add icon
 
 You can also add an icon to your alert. You can select between Fontawesome and Glyphicons
 By default no icon is selected.
 
 >[example](https://www.dropbox.com/s/03enaqo7cw4eud9/alert.png?dl=0)
-
