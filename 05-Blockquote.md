@@ -21,7 +21,7 @@ so the equivalent structure in "structure mode" is:
 In order to achieve this you will need the aldryn bootstrap3 plugin and the text-plugin
 
 
-### usage
+### Usage
 
 1. In your project switch to structure mode and add the boostrap3 plugin "blockquote"
 
@@ -34,7 +34,7 @@ In order to achieve this you will need the aldryn bootstrap3 plugin and the text
 ***
 
 
-### cite tag
+### Cite tag
 
 If you wish to add the cite tag 
 
@@ -43,4 +43,3 @@ you will need to change to source in the CKeditor and add this line
 `<footer>Someone famous in <cite title="Source Title">Source Title</cite></footer>`
 
 >[example](https://www.dropbox.com/s/drigztf5vb9imd1/blockquote-cite.png?dl=0)
-
