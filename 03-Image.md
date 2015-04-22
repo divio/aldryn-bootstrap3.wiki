@@ -4,7 +4,7 @@
 
 ###introduction
 
-The basic dom structure of the bootstrap grid is this:
+The basic dom structure of the bootstrap image is this:
 
 `<img src="..." class="img-responsive" alt="Responsive image">`
 
@@ -26,7 +26,7 @@ In order to achieve this you will need the aldryn bootstrap3 plugin
 ***
 
 
-## img-responsive
+### img-responsive
 
 By default the image plugin will add the class img-responsive.
 In case you want to remove the class img-responsive e.g. (because on mobile the image will be too small):
@@ -35,7 +35,7 @@ Go to the bottom and click on the advanced field show and uncheck img-responsive
 
 >[example](https://www.dropbox.com/s/jmtzgle9v94vgy5/img-responsive.png?dl=0)
 
-## Aspect ratio:
+### Aspect ratio:
 
 You can add an aspect ration to your image.
 we provide:
