@@ -15,4 +15,11 @@ or
 
 ## How to install it locally on your machine
 
-> [read the docs](http://docs.aldryn.com/en/latest/how-to/local_development.html)
+>This plugin requires Django CMS 3.0 or higher to be properly installed.
+
+In your projects activate `virtualenv`_,
+run `pip instal aldryn-bootstrap3 `.
+Add 'aldryn_bootstrap3' to your INSTALLED_APPS setting.
+Run `manage.py migrate aldryn_bootstrap3`
+
+> [for more info regarding the local setup read the docs](http://docs.aldryn.com/en/latest/how-to/local_development.html)
