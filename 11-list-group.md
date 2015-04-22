@@ -2,7 +2,7 @@
 
 > List groups are a flexible and powerful component for displaying not only simple lists of elements, but complex ones with custom content.
 
-###introduction
+### Introduction
 
 The basic dom structure of the bootstrap list-group is this:
 
@@ -21,7 +21,7 @@ so the equivalent structure in "structure mode" is:
 
 In order to achieve this you will need the aldryn bootstrap3 plugin
 
-###usage
+### Usage
 
 1. In your project switch to structure mode and add the boostrap3 plugin "list-group"
 
@@ -29,6 +29,4 @@ In order to achieve this you will need the aldryn bootstrap3 plugin
 
 
 >it should look like this [example](https://www.dropbox.com/s/z7j6bcmvwx8zm4n/list-group-structure.png?dl=0) 
-
-***
 
