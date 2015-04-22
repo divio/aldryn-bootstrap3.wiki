@@ -1,4 +1,4 @@
-# How to install it on your Aldryn site
+## How to install it on your Aldryn site
 
 > add a new project and select the aldryn bootstrap3 boilerplate
 
@@ -9,6 +9,6 @@ or
 ***
 
 
-# How to install it locally on your machine
+## How to install it locally on your machine
 
 > [read the docs](http://docs.aldryn.com/en/latest/how-to/local_development.html)
