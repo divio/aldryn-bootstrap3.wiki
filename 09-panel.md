@@ -2,7 +2,7 @@
 
 > While not always necessary, sometimes you need to put your DOM in a box. For those situations, try the panel component.
 
-###introduction
+### Introduction
 
 The basic dom structure of the panel is this:
 
@@ -23,7 +23,7 @@ so the equivalent structure in "structure mode" is:
 In order to achieve this you will need the aldryn bootstrap3 plugin and the text plugin
 
 
-###usage
+### Usage
 
 1. In your project switch to structure mode and add the boostrap3 plugin "panel"
 
@@ -36,9 +36,8 @@ In order to achieve this you will need the aldryn bootstrap3 plugin and the text
 ***
 
 
-##Custom panel header/footer
+## Custom panel header/footer
 
 by default there is no panel header body or footer selected. You need to check it first in the checkbox.
 
 >[example](https://www.dropbox.com/s/c6iihdaa48qddqi/panel-activate.png?dl=0)
-
