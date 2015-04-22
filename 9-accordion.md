@@ -32,15 +32,3 @@ In order to achieve this, you will need the aldryn bootstrap3 plugin and the tex
 
 ***
 
-
-##Custom Class link/button
-
-You can also add a custom class to you link/button. In order to do so select custom in context field.
-
-Go to the bottom and click on the advanced field show to add your own class.
-
->[example](https://www.dropbox.com/s/we3ooghip6ajvp6/link%3Abutton%20custom%20class.png?dl=0)
-
-##icons
-
-You can add icons to your buttons by default you can select between Fontawesome and Glyphicons
