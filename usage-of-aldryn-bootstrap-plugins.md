@@ -12,17 +12,17 @@ The basic dom structure of the bootstrap grid is this:
 
 `<div class="container">`
 
-     `<div class="row">`
+     <div class="row">
 
-          `<div class="col-md-24">`
+          <div class="col-md-24">`
 
 so the equivalent structure in structure mode is:
 
 `style plugin "container"`
 
-     `boostrap plugin "row"`
+     boostrap plugin "row"
 
-          `boostrap plugin "column"`
+          boostrap plugin "column"`
 
 In order to achieve this we will need the [style plugin](https://github.com/aldryn/aldryn-style)
 and aldryn bootstrap3 plugin
