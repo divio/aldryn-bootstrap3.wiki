@@ -1,6 +1,6 @@
 ## Label
 
-> You can highlight a text with label.
+You can highlight a text with label.
 
 ### Introduction
 
