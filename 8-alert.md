@@ -32,13 +32,10 @@ In order to achieve this you will need the aldryn bootstrap3 plugin and the text
 ***
 
 
-## add icon
+### add icon
 
 You can also add an icon to your alert. You can select between Fontawesome and Glyphicons
 By default no icon is selected.
 
 >[example](https://www.dropbox.com/s/03enaqo7cw4eud9/alert.png?dl=0)
 
-##icons
-
-You can add icons to your buttons by default you can select between Fontawesome and Glyphicons
