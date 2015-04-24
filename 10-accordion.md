@@ -6,7 +6,7 @@ Extend the default collapse behavior to create an accordion with the panel compo
 
 The basic dom structure of the accordion is this:
 
-[click here](http://getbootstrap.com/javascript/#collapse-example-accordion)
+>[click here](http://getbootstrap.com/javascript/#collapse-example-accordion)
 
 
 so the equivalent structure in "structure mode" is:
