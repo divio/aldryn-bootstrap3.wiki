@@ -1,8 +1,8 @@
 ### Spacer
 
-> This is an empty div that enables you to add some space between your content.
+This is an empty div that enables you to add some space between your content.
 
-[example](https://www.dropbox.com/s/bnoey6j9qbneiwz/spacer-example.png?dl=0)
+>[example](https://www.dropbox.com/s/bnoey6j9qbneiwz/spacer-example.png?dl=0)
 
 
 ### Introduction
