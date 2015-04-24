@@ -1,6 +1,6 @@
 ## Button and Link
 
-> Extend the default collapse behavior to create an accordion with the panel component.
+Extend the default collapse behavior to create an accordion with the panel component.
 
 ### Introduction
 
