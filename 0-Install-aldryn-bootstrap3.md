@@ -25,4 +25,4 @@ Add 'aldryn_bootstrap3' to your INSTALLED_APPS setting.
 
 Run `manage.py migrate aldryn_bootstrap3`
 
-> [for more info regarding the local setup read the docs](http://docs.aldryn.com/en/latest/how-to/local_development.html)
+> [for more info regarding the local setup with aldryn read the docs](http://docs.aldryn.com/en/latest/how-to/local_development.html)
