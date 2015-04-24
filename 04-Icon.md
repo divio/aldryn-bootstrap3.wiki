@@ -40,7 +40,7 @@ In order to achieve this you will need the aldryn bootstrap3 plugin
 ***
 
 
-###Custom Class
+### Custom Class
 
 You can also add a custom class to you icon. In order to do so click on the advanced field show to add your own class.
 
