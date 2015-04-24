@@ -4,9 +4,9 @@ Icons plugin provides you scalable vector icons that can instantly be customized
 
 you can choose from:
 
-> Glyphicons which includes over 250 glyphs in font format from the Glyphicon Halflings set. 
+**Glyphicons** which includes over 250 glyphs in font format from the Glyphicon Halflings set. 
 
-> Fontawesome with a library containing around 519 icons.
+**Fontawesome** with a library containing around 519 icons.
 
 ### Introduction
 
