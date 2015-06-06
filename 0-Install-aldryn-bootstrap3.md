@@ -15,7 +15,7 @@ or
 
 ## How to install it locally on your machine
 
->This plugin requires Django CMS 3.0 or higher and `django filer <https://github.com/stefanfoulis/django-filer>`_ to be properly installed.
+>This plugin requires Django CMS 3.0 or higher and django filer to be properly installed.
 
 In your projects activate `virtualenv`_,
 
