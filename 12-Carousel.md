@@ -41,6 +41,10 @@ This action will force you to deploy your project.
 
 >[example](https://www.dropbox.com/s/lc2uxhaopwdm5ik/carousel-add-style-.png?dl=0)
 
+To add additional styles within your settings.py just simply add::
+
+    GALLERY_STYLES = 'feature'
+
 ### Add the custom style to the templates
 
 To be able to use your own style carousel you need to copy the templates from the standard folder to your own.
