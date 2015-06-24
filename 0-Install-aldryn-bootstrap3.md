@@ -19,7 +19,7 @@ or
 
 In your projects activate `virtualenv`_,
 
-run `pip instal aldryn-bootstrap3 `.
+run `pip install aldryn-bootstrap3 `.
 
 Add 'aldryn_bootstrap3' to your INSTALLED_APPS setting.
 
