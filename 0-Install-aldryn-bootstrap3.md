@@ -17,7 +17,7 @@ or
 
 >This plugin requires Django CMS 3.0 or higher and django filer to be properly installed.
 
-In your projects activate `virtualenv`_,
+In your projects activate `virtualenv`,
 
 run `pip install aldryn-bootstrap3 `.
 
