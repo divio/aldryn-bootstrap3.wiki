@@ -1,6 +1,6 @@
 # Welcome to the aldryn-bootstrap3 wiki!
 
-NOTICE: Version 1.1.0 drops support for Django < 1.8
+NOTICE: Version 1.1.0 drops support for Django < 1.8. If you are using older Djangos, please pin this requirement to <1.1.0.
 
 Aldryn-bootstrap3 is a plugin bundle provided for django CMS. This package extends the most used components of the Bootstrap framework. It uses a variety of components for rapid frontend development and implements various best practices from within the front-end community.
 
