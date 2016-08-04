@@ -23,6 +23,13 @@ run `pip install aldryn-bootstrap3 `.
 
 Add 'filer' and then 'aldryn_bootstrap3' to your INSTALLED_APPS setting.
 
+    INSTALLED_APPS = (
+        ...
+        'filer',
+        'aldryn_bootstrap3',
+        ...
+    )
+
 Run `manage.py migrate aldryn_bootstrap3`
 
 > [for more info regarding the local setup with aldryn read the docs](http://docs.aldryn.com/en/latest/how-to/local_development.html)
