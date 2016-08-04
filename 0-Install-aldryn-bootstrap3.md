@@ -21,7 +21,7 @@ In your projects activate `virtualenv`,
 
 run `pip install aldryn-bootstrap3 `.
 
-Add 'aldryn_bootstrap3' to your INSTALLED_APPS setting.
+Add 'filer' and then 'aldryn_bootstrap3' to your INSTALLED_APPS setting.
 
 Run `manage.py migrate aldryn_bootstrap3`
 
